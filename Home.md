@@ -1,6 +1,6 @@
 # SatChecker Development Wiki
 
-* Architecture
+* [Architecture](architecture)
 * Deployment Info
 * Testing
 * Local Environment Setup
