@@ -2,7 +2,7 @@
 
 * [Architecture](architecture)
 * [API Documentation](https://satchecker.readthedocs.io/en/latest/)
-* [Deployment Info](deployment
+* [Deployment Info](deployment)
 * [Testing](testing)
 * [Local Environment Setup](setup)
 * [Development Workflow](workflow)
