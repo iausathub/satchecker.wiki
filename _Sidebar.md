@@ -8,3 +8,5 @@
 * [TLE Data Collection](tle-data-collection)
 * [Satellite Propagation](satellite-propagation)
 * [Glossary](glossary)
+  *[Coordinate Systems](glossary#coordinate-systems)
+    * [TEME](glossary#teme)
