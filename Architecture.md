@@ -12,8 +12,8 @@ The Satellite Constellation Observation Repository (SCORE) also uses the name/id
 
 The raw TLE data for a satellite is also available via another endpoint, which gives the option to either get all available data for a satellite or limit it to a certain date range.
 
-## Field of View (FOV)
-The FOV API provides the ability to see which satellites are predicted to cross the specified field of view at a given date/time/geographic location. The field of view is given by an RA/Dec coordinate for the center, and either a radius or rectangular area in degrees.
+## Field of View (FOV) - TBD
+The FOV API will provide the ability to see which satellites are predicted to cross the specified field of view at a given date/time/geographic location. The field of view is given by an RA/Dec coordinate for the center, and either a radius or rectangular area in degrees.
 
 Satellites can be searched by name or by NORAD id, and at either at a single date/time or over a date range. All dates used as endpoint parameters are Julian dates. The Ephemeris API also has an endpoint that will propagate a satellite’s position using a user-specified TLE.
 
