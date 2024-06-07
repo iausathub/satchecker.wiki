@@ -71,3 +71,9 @@ You can populate the test database with the `retrieve_TLE.py` script in the `sat
     ```bash
     http://localhost:5000/ephemeris/name/?name=STARLINK-1600&latitude=40.1106&longitude=-88.2073&elevation=222&julian_date=2460000.1
     ```
+
+## Celery/Redis setup 
+### under construction
+1. Install Redis w/ default settings.
+2. pip install Celery
+3. from api directory `celery -A satchecker.celery worker --loglevel INFO`
