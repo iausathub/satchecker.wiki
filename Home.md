@@ -5,7 +5,7 @@
 * [Deployment Info](deployment)
 * [Testing](testing)
 * [Local Environment Setup](setup)
-* [Development Workflow](workflow)
+* [Development Workflow](development-workflow)
 * [TLE Data Collection](tle-data-collection)
 * [Satellite Propagation](satellite-propagation)
 * [Glossary](glossary)
