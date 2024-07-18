@@ -28,20 +28,20 @@ SatChecker uses Celery for task management, primarily to distribute the individu
 
 Field | Description | Type
 -- | -- | --
-ALTITUDE-DEG | Satellite position altitude in degrees at the given time and location | float
-AZIMUTH-DEG | Satellite position azimuth in degrees at the given time and location | float
-CATALOG_ID | NORAD ID of the satellite | integer
-DATA_SOURCE | Source for the TLE data used to generate this satellite position (either Celestrak or Space-Track | text
-DDEC-DEG_PER_SEC | Change in declination position in degrees per second | float
-DECLINATION-DEG | Declination of the satellite at this specific date/time/location in decimal degrees | float
-DRA_COSDEC-DEG_PER_SEC | Change in declination in degrees per second | float
-ILLUMINATED | Whether the satellite is illuminated at the given time and location | bool
-JULIAN_DATE | The date/time corresponding to the given position prediction | float
-NAME | Name of the satellite (either specified by the user, or the one associated with the given NORAD ID and TLE data) | text
-OBSERVER_GCRS_KM | Position vector for the observer (Geocentric Celestial Reference System (GCRS)) | array[ float ]
-PHASE_ANGLE-DEG | The angle between the satellite, the observer, and the sun in degrees | float
-RANGE-KM | Distance to the satellite in kilometers | float
-RANGE_RATE-KM_PER_SEC | Velocity of the satellite in kilometers per second | float
-RIGHT_ASCENSION-DEG | Right Ascension of the satellite at this specific date/time/location in decimal degrees | float
-SATELLITE_GCRS_KM | Position vector for the satellite (Geocentric Celestial Reference System (GCRS)) | array[ float ]
-TLE-DATE | Date that the TLE used to generate this position information was collected (UTC) | text (datetime)
+altitude_deg | Satellite position altitude in degrees at the given time and location | float
+azimuth_deg | Satellite position azimuth in degrees at the given time and location | float
+catalog_id | NORAD ID of the satellite | integer
+data_source | Source for the TLE data used to generate this satellite position (either Celestrak or Space-Track | text
+ddec_deg_per_sec | Change in declination position in degrees per second | float
+declination_deg | Declination of the satellite at this specific date/time/location in decimal degrees | float
+dra_cosdec_deg_per_sec | Change in declination in degrees per second | float
+illuminated | Whether the satellite is illuminated at the given time and location | bool
+julian_date | The date/time corresponding to the given position prediction | float
+name | Name of the satellite (either specified by the user, or the one associated with the given NORAD ID and TLE data) | text
+observer_gcrs_km | Position vector for the observer (Geocentric Celestial Reference System (GCRS)) | array[ float ]
+phase_angle_deg | The angle between the satellite, the observer, and the sun in degrees | float
+range_km | Distance to the satellite in kilometers | float
+range_rate_km_per_sec | Velocity of the satellite in kilometers per second | float
+right_ascension_deg | Right Ascension of the satellite at this specific date/time/location in decimal degrees | float
+satellite_gcrs_km | Position vector for the satellite (Geocentric Celestial Reference System (GCRS)) | array[ float ]
+tle_date | Date that the TLE used to generate this position information was collected (UTC) | text (datetime)
