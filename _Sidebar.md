@@ -1,4 +1,5 @@
 ## Wiki Navigation
+* [Home](https://github.com/iausathub/satchecker/wiki)
 * [Local Environment Setup](setup)
   * [Local Installation](Setup#local-installation)
   * [Local Database](Setup#local-database)
