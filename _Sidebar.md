@@ -1,3 +1,4 @@
+## Wiki Navigation
 * [Local Environment Setup](setup)
   * [Local Installation](Setup#local-installation)
   * [Local Database](Setup#local-database)
