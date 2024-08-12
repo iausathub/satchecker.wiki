@@ -6,8 +6,6 @@
   * [Implementation](architecture#implementation)
     * [API Response Details](architecture#response)
 * [API Documentation](https://satchecker.readthedocs.io/en/latest/)
-* [Deployment Info](deployment)
-* [Testing](testing)
 * [Local Environment Setup](setup)
   * [Local Installation](Setup#local-installation)
     * [Dependencies](Setup#dependencies)
