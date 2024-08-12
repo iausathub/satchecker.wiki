@@ -20,7 +20,7 @@ source venv/bin/activate
 ```
 3. Install the requirements:
 ```bash
-cd api
+cd src/api
 pip install -r requirements.txt
 ```
 5. Start the API server:
