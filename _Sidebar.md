@@ -1,18 +1,18 @@
-* [Architecture](architecture)
-  * [Overview](Architecture#overview)
-    * [Ephemeris](Architecture#ephemeris)
-    * [Tools](Architecture#tools)
-    * [Field of View](Architecture#field-of-view-fov---tbd)
-  * [Implementation](architecture#implementation)
-    * [API Response Details](architecture#response)
-* [API Documentation](https://satchecker.readthedocs.io/en/latest/)
 * [Local Environment Setup](setup)
   * [Local Installation](Setup#local-installation)
-    * [Dependencies](Setup#dependencies)
-    * [Setup](Setup#setup)
   * [Local Database](Setup#local-database)
 * [Development Workflow](development-workflow)
   * [Generating Documentation](development-workflow#generating-documentation-from-docstrings)
+
+***
+
+* [Architecture](architecture)
+  * [Overview](Architecture#overview)
+  * [Implementation](architecture#implementation)
+* [API Documentation](https://satchecker.readthedocs.io/en/latest/)
+
+***
+
 * [TLE Data Collection](tle-data-collection)
   * [Data Sources](tle-data-collection#data-sources)
   * [Satellite Names/IDs](tle-data-collection#satellite-namesids)
@@ -22,9 +22,4 @@
   * [Skyfield Implementation](satellite-propagation#skyfield-implementation)
 * [Glossary](glossary)
   * [Coordinate Systems](glossary#coordinate-systems)
-    * [TEME](glossary#teme)
-    * [GRCS](glossary#gcrs)
-    * [ECEF](glossary#ecef)
-    * [ECI](glossary#eci)
-    * [ENU](glossary#enu)
   * [TLE](glossary#tle)
