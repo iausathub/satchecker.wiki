@@ -10,7 +10,7 @@ The Tools API has some supporting resources for satellite information and data a
 
 The Satellite Constellation Observation Repository (SCORE) also uses the name/id check endpoints for a tool to query the most recent name associated with a given NORAD id for data submission consistency.
 
-The raw TLE data for a satellite is also available via another endpoint, which gives the option to either get all available data for a satellite or limit it to a certain date range.
+The raw TLE data for a satellite and metadata for each satellite is also available via other endpoints, which gives the option to either get all available data for a satellite or limit it to a certain date range.
 
 ## Field of View (FOV) - TBD
 The FOV API will provide the ability to see which satellites are predicted to cross the specified field of view at a given date/time/geographic location. The field of view is given by an RA/Dec coordinate for the center, and either a radius or rectangular area in degrees.
