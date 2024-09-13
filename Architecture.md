@@ -45,3 +45,4 @@ range_rate_km_per_sec | Velocity of the satellite in kilometers per second | flo
 right_ascension_deg | Right Ascension of the satellite at this specific date/time/location in decimal degrees | float
 satellite_gcrs_km | Position vector for the satellite (Geocentric Celestial Reference System (GCRS)) | array[ float ]
 tle_date | Date that the TLE used to generate this position information was collected (UTC) | text (datetime)
+international_designator | International designator/COSPAR ID for the satellite | text
