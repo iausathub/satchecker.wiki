@@ -46,3 +46,4 @@ right_ascension_deg | Right Ascension of the satellite at this specific date/tim
 satellite_gcrs_km | Position vector for the satellite (Geocentric Celestial Reference System (GCRS)) | array[ float ]
 tle_date | Date that the TLE used to generate this position information was collected (UTC) | text (datetime)
 international_designator | International designator/COSPAR ID for the satellite | text
+tle_epoch | Date that the TLE used to calculate the satellite position was created/valid for (UTC timezone) | text (datetime)
