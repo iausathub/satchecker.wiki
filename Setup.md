@@ -25,6 +25,7 @@ pip install -r requirements.txt
 ```
 5. Start the API server:
 ```bash
+export PYTHONPATH=/pathtosatchecker/satchecker/src
 flask run
 ```
 6. http://localhost:5000 should now redirect to the API documentation - actual API endpoints require a local test database to be set up.
