@@ -23,26 +23,26 @@ source venv/bin/activate
 cd src/api
 pip install -r requirements.txt
 ```
-5. Start the API server:
+
+4. Set the environment variable for using the local database in ```.flaskenv```:
 ```bash
-export PYTHONPATH=/pathtosatchecker/satchecker/src
-flask run
+LOCAL_DB=1
 ```
-6. http://localhost:5000 should now redirect to the API documentation - actual API endpoints require a local test database to be set up.
 
 <a name="local-database"></a>
 ### Local Database
-The steps below are to set up the database to run in a Docker container for easier setup/cleanup, but you can use the `db.sql` file to set up the PostgreSQL database on your machine if you prefer.
 
-You can populate the test database with the `retrieve_TLE.py` script in the `satchecker/data` directory. Since there isn't a pre-determined set of test data, it will differ for each machine but that shouldn't matter.
+#### Using a Local PostgreSQL database
+1. Run this from either PGAdmin or the command line (from the main satchecker directory):
+```bash
+psql -U <username> -h <host> -d <dbname> -f /dev/local_db/db.sql
+```
 
-1. Set the environment variable for using the local database in ```.flaskenv```:
-    ```bash
-    LOCAL_DB=1
-    ```
-2. Install Docker Desktop for your OS: https://www.docker.com/products/docker-desktop (or PostgreSQL if you prefer to run it locally)
-3. Open a terminal and navigate to the `setup/local_db` directory on your machine.
-4. Run the following command to build the Docker image:
+#### Using Docker
+
+1. Install Docker Desktop for your OS: https://www.docker.com/products/docker-desktop (or PostgreSQL if you prefer to run it locally)
+2. Open a terminal and navigate to the `dev/local_db` directory on your machine.
+3. Run the following command to build the Docker image:
    ```bash
    docker build -t satchecker-db .
    ```
@@ -50,14 +50,34 @@ You can populate the test database with the `retrieve_TLE.py` script in the `sat
    ```bash
    docker volume create satchecker_db_vol
    ```
-5. Run the following command to start the container:
+4. Run the following command to start the container:
 
     ```bash
     docker run -d --name satchecker-db -v satchecker_db_vol:/var/lib/postgresql/data -p 5432:5432 satchecker-db
     ```
     You may have to replace the 5432 with a different port if you already have a PostgreSQL instance running on your machine (xxxx:5432).
 
-6. Run the retrieve_TLE.py script in both modes to populate the database with supplemental and general TLE data:
+### Celery/Redis setup 
+(under construction)
+1. Install Redis w/ default settings.
+2. pip install Celery
+3. from api directory `celery -A satchecker.celery worker --loglevel INFO`
+
+
+### Running SatChecker locally
+1. Confirm the login details for your local database in `src/api/config.py` and change any of the fields below if needed. The dockerfile uses `sat123` as a db password, so if you used that you'll need to change the password here.
+
+```python
+username, password, host, port, dbname = (
+            "postgres",
+            "postgres",
+            "localhost",
+            "5432",
+            "satchecker_test",
+        )
+```
+
+2. Run the retrieve_TLE.py script in both modes to populate the database with supplemental and general TLE data (change db login as needed):
 
    ```bash
    python retrieve_TLE.py -m gp -s localhost -p 5432 -d postgres -u postgres -pw sat123 -sc celestrak
@@ -67,14 +87,15 @@ You can populate the test database with the `retrieve_TLE.py` script in the `sat
    python retrieve_TLE.py -m sup -s localhost -p 5432 -d postgres -u postgres -pw sat123 -sc celestrak
     ```
 
-7. You can now connect to the database using your preferred PostgreSQL client to verify the data was loaded correctly. If you changed any of the database setup fields, you'll have to update them in `utils.py` in the SatChecker code to match.
-8. Sample request to test the database connection:
+3. Start the API server:
+```bash
+export PYTHONPATH=/pathtosatchecker/satchecker/src
+flask run
+```
+
+4. http://localhost:5000 should now redirect to the API documentation.
+
+5. Sample request to test the database connection:
     ```bash
     http://localhost:5000/ephemeris/name/?name=STARLINK-1600&latitude=40.1106&longitude=-88.2073&elevation=222&julian_date=2460000.1
     ```
-
-## Celery/Redis setup 
-### under construction
-1. Install Redis w/ default settings.
-2. pip install Celery
-3. from api directory `celery -A satchecker.celery worker --loglevel INFO`
