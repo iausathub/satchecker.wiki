@@ -16,5 +16,9 @@ Right now the code is set up to use [Black](https://black.readthedocs.io/en/stab
 
 Ruff and Black can be set up to run as pre-commit hooks, but they are also run on every push to a branch in the run_tests.yml workflow (which also runs all the tests)
 
+## Type Checking
+Type checking is done with [mypy](https://mypy.readthedocs.io/en/stable/).
+To run type checking, run `mypy .` from the root satchecker directory.
+
 ## Deployment
-Deployment is managed by NOIRLab IT using Kubernetes in AWS to manage containers with the API, Celery, and Redis - merges to `develop` are deployed to our develop/testing environment here: https://dev.satchecker.cps.iau.noirlab.edu/, and merges to the `main` branch will be deployed to the official version here: https://satchecker.cps.iau.org/ 
+Deployment is managed by NOIRLab IT using Kubernetes in AWS to manage containers with the API, Celery, and Redis - merges to `develop` are deployed to our develop/testing environment here: https://dev.satchecker.cps.iau.noirlab.edu/, and merges to the `main` branch will be deployed to the official version here: https://satchecker.cps.iau.org/

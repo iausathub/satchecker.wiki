@@ -1,7 +1,7 @@
 # SatChecker Development Wiki
 
 #### [Local Environment Setup](setup)
-Steps to get the API, database, Redis, and Celery set up locally for development 
+Steps to get the API, database, Redis, and Celery set up locally for development
 
 #### [Development Workflow](development-workflow)
 Notes related to building documentation, todos, etc.
@@ -12,7 +12,7 @@ Additional notes for anyone interested in contributing to this project.
 ***
 
 #### [Architecture](architecture)
-Overview of project design, diagrams, and other implementation info 
+Overview of project design, diagrams, and other implementation info
 
 #### [API Documentation](https://satchecker.readthedocs.io/en/latest/)
 Currently published version of the API and code documentation

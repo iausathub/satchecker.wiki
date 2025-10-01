@@ -24,9 +24,27 @@ cd src/api
 pip install -r requirements.txt
 ```
 
-4. Set the environment variable for using the local database in ```.flaskenv```:
+4. Configure the database - either set the environment variable for using the local database in ```.flaskenv```:
 ```bash
 LOCAL_DB=1
+```
+or change the database configuration in ```.flaskenv``` (for example):
+```bash
+DB_USERNAME=postgres
+DB_PASSWORD=postgres
+DB_HOST=localhost # (or your database host)
+DB_PORT=5432
+DB_NAME=satchecker_test
+```
+or in ```src/api/config.py```:
+```python
+username, password, host, port, dbname = (
+            "postgres",
+            "postgres",
+            "localhost", # (or your database host)
+            "5432",
+            "satchecker_test",
+        )
 ```
 
 <a name="local-database"></a>
@@ -57,7 +75,7 @@ psql -U <username> -h <host> -d <dbname> -f /dev/local_db/db.sql
     ```
     You may have to replace the 5432 with a different port if you already have a PostgreSQL instance running on your machine (xxxx:5432).
 
-### Celery/Redis setup 
+### Celery/Redis setup
 (under construction)
 1. Install Redis w/ default settings.
 2. pip install Celery
