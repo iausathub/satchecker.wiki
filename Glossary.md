@@ -30,7 +30,7 @@ It differs from GCRS in the following ways:
   * GCRS is primarily used in astronomy and astrodynamics for precisely describing the positions and motions of celestial bodies.
 
 <a name="eci"></a>
-## ECI 
+## ECI
 **Earth-centered inertial:** Earth-Centered Inertial (ECI) coordinate system is a reference frame used in aerospace engineering, astronomy, and satellite navigation. ECI is centered on the Earth. Its origin (0,0,0) is located at the center of the Earth's mass. The "inertial" aspect means that the coordinate system is non-rotating and remains fixed with respect to the stars.
 
 ECI provides a stable and consistent reference frame for describing the positions and motions of objects in space relative to the Earth. It's particularly useful for applications like satellite tracking, spacecraft navigation, and astrodynamics, where precise positioning and velocity information are required. ECI is often used alongside other coordinate systems, such as ECEF (Earth-Centered, Earth-Fixed), which is referenced to the Earth's surface.
